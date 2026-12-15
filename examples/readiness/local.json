@@ -1,0 +1,3853 @@
+{
+  "mode": "local",
+  "at": "2026-12-15T19:40:13.162Z",
+  "model": "qwen2.5-coder:7b",
+  "rows": [
+    {
+      "id": "REC-01",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 457,
+      "firstMs": null,
+      "input": 116,
+      "output": 29,
+      "endToEndTokensPerSecond": 63.5,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-01",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 478,
+      "firstMs": null,
+      "input": 116,
+      "output": 33,
+      "endToEndTokensPerSecond": 69,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-01",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 355,
+      "firstMs": 29,
+      "input": 116,
+      "output": 29,
+      "endToEndTokensPerSecond": 81.7,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-01",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 360,
+      "firstMs": 46,
+      "input": 116,
+      "output": 33,
+      "endToEndTokensPerSecond": 91.7,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-02",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 481,
+      "firstMs": 108,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 66.5,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-02",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 450,
+      "firstMs": 79,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 62.2,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-02",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 542,
+      "firstMs": null,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 59,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-02",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 399,
+      "firstMs": null,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 70.2,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-03",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 649,
+      "firstMs": null,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 43.1,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-03",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 953,
+      "firstMs": null,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 33.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-03",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 635,
+      "firstMs": 74,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 44.1,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-03",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 527,
+      "firstMs": 70,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 60.7,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-04",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 680,
+      "firstMs": 250,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 47.1,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-04",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 595,
+      "firstMs": 176,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 47.1,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-04",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 513,
+      "firstMs": null,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 62.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-04",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 496,
+      "firstMs": null,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 56.5,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku",
+        "action"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-05",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 539,
+      "firstMs": null,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 51.9,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-05",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 616,
+      "firstMs": null,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 51.9,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-05",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 428,
+      "firstMs": 39,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 65.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-05",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 475,
+      "firstMs": 64,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 67.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-06",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 665,
+      "firstMs": 204,
+      "input": 116,
+      "output": 33,
+      "endToEndTokensPerSecond": 49.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-06",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 616,
+      "firstMs": 163,
+      "input": 116,
+      "output": 29,
+      "endToEndTokensPerSecond": 47.1,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-06",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 524,
+      "firstMs": null,
+      "input": 116,
+      "output": 33,
+      "endToEndTokensPerSecond": 63,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-06",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 487,
+      "firstMs": null,
+      "input": 116,
+      "output": 29,
+      "endToEndTokensPerSecond": 59.5,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-07",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 576,
+      "firstMs": null,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 48.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-07",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 560,
+      "firstMs": null,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 57.1,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-07",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 430,
+      "firstMs": 35,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 65.1,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-07",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 477,
+      "firstMs": 64,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 67.1,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-08",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 596,
+      "firstMs": 188,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 53.7,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-08",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 563,
+      "firstMs": 157,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 49.7,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-08",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 503,
+      "firstMs": null,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 63.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-08",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 479,
+      "firstMs": null,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 58.5,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-09",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 544,
+      "firstMs": null,
+      "input": 114,
+      "output": 28,
+      "endToEndTokensPerSecond": 51.5,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-09",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 594,
+      "firstMs": null,
+      "input": 114,
+      "output": 33,
+      "endToEndTokensPerSecond": 55.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-09",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 428,
+      "firstMs": 43,
+      "input": 114,
+      "output": 28,
+      "endToEndTokensPerSecond": 65.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-09",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 460,
+      "firstMs": 58,
+      "input": 114,
+      "output": 33,
+      "endToEndTokensPerSecond": 71.7,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-10",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 537,
+      "firstMs": 176,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 59.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-10",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 466,
+      "firstMs": 134,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 60.1,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-10",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 393,
+      "firstMs": null,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 81.4,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-10",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 438,
+      "firstMs": null,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 63.9,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-11",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 462,
+      "firstMs": null,
+      "input": 116,
+      "output": 28,
+      "endToEndTokensPerSecond": 60.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-11",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 492,
+      "firstMs": null,
+      "input": 116,
+      "output": 32,
+      "endToEndTokensPerSecond": 65,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-11",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 392,
+      "firstMs": 36,
+      "input": 116,
+      "output": 28,
+      "endToEndTokensPerSecond": 71.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-11",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 381,
+      "firstMs": 50,
+      "input": 116,
+      "output": 32,
+      "endToEndTokensPerSecond": 84,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-12",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 588,
+      "firstMs": 171,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 54.4,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-12",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 543,
+      "firstMs": 149,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 51.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-12",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 518,
+      "firstMs": null,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 61.8,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-12",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 656,
+      "firstMs": null,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 42.7,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-13",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 466,
+      "firstMs": null,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 60.1,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-13",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 886,
+      "firstMs": null,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 36.1,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-13",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 396,
+      "firstMs": 37,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 70.7,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-13",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 415,
+      "firstMs": 54,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 77.1,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-14",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 624,
+      "firstMs": 172,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 51.3,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-14",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 623,
+      "firstMs": 183,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 44.9,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-14",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 538,
+      "firstMs": null,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 59.5,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-14",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 571,
+      "firstMs": null,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 49,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-15",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 635,
+      "firstMs": null,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 44.1,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-15",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 584,
+      "firstMs": null,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 54.8,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-15",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 538,
+      "firstMs": 79,
+      "input": 113,
+      "output": 28,
+      "endToEndTokensPerSecond": 52,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-15",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 421,
+      "firstMs": 56,
+      "input": 113,
+      "output": 32,
+      "endToEndTokensPerSecond": 76,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-16",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 554,
+      "firstMs": 157,
+      "input": 116,
+      "output": 33,
+      "endToEndTokensPerSecond": 59.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-16",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 567,
+      "firstMs": 137,
+      "input": 116,
+      "output": 29,
+      "endToEndTokensPerSecond": 51.1,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-16",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 462,
+      "firstMs": null,
+      "input": 116,
+      "output": 33,
+      "endToEndTokensPerSecond": 71.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-16",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 630,
+      "firstMs": null,
+      "input": 116,
+      "output": 29,
+      "endToEndTokensPerSecond": 46,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "sku"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-01",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 472,
+      "firstMs": null,
+      "input": 103,
+      "output": 20,
+      "endToEndTokensPerSecond": 42.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-01",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 420,
+      "firstMs": null,
+      "input": 103,
+      "output": 24,
+      "endToEndTokensPerSecond": 57.1,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-01",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 271,
+      "firstMs": 38,
+      "input": 103,
+      "output": 20,
+      "endToEndTokensPerSecond": 73.8,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-01",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 309,
+      "firstMs": 54,
+      "input": 103,
+      "output": 24,
+      "endToEndTokensPerSecond": 77.7,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-02",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 373,
+      "firstMs": 142,
+      "input": 105,
+      "output": 21,
+      "endToEndTokensPerSecond": 56.3,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "decision",
+        "cents"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "REF-02",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 488,
+      "firstMs": 283,
+      "input": 105,
+      "output": 17,
+      "endToEndTokensPerSecond": 34.8,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "decision",
+        "cents"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "REF-02",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 336,
+      "firstMs": null,
+      "input": 105,
+      "output": 21,
+      "endToEndTokensPerSecond": 62.5,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "decision",
+        "cents"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "REF-02",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 500,
+      "firstMs": null,
+      "input": 105,
+      "output": 17,
+      "endToEndTokensPerSecond": 34,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "decision",
+        "cents"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "REF-03",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 333,
+      "firstMs": null,
+      "input": 103,
+      "output": 17,
+      "endToEndTokensPerSecond": 51.1,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-03",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 414,
+      "firstMs": null,
+      "input": 103,
+      "output": 21,
+      "endToEndTokensPerSecond": 50.7,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-03",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 273,
+      "firstMs": 57,
+      "input": 103,
+      "output": 17,
+      "endToEndTokensPerSecond": 62.3,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-03",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 362,
+      "firstMs": 70,
+      "input": 103,
+      "output": 21,
+      "endToEndTokensPerSecond": 58,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-04",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 498,
+      "firstMs": 160,
+      "input": 102,
+      "output": 24,
+      "endToEndTokensPerSecond": 48.2,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-04",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 619,
+      "firstMs": 130,
+      "input": 102,
+      "output": 20,
+      "endToEndTokensPerSecond": 32.3,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-04",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 397,
+      "firstMs": null,
+      "input": 102,
+      "output": 24,
+      "endToEndTokensPerSecond": 60.5,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-04",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 402,
+      "firstMs": null,
+      "input": 102,
+      "output": 20,
+      "endToEndTokensPerSecond": 49.8,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-05",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 484,
+      "firstMs": null,
+      "input": 105,
+      "output": 20,
+      "endToEndTokensPerSecond": 41.3,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-05",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 523,
+      "firstMs": null,
+      "input": 105,
+      "output": 24,
+      "endToEndTokensPerSecond": 45.9,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-05",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 382,
+      "firstMs": 51,
+      "input": 105,
+      "output": 20,
+      "endToEndTokensPerSecond": 52.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-05",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 387,
+      "firstMs": 92,
+      "input": 105,
+      "output": 24,
+      "endToEndTokensPerSecond": 62,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-06",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 560,
+      "firstMs": 169,
+      "input": 103,
+      "output": 21,
+      "endToEndTokensPerSecond": 37.5,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "decision",
+        "cents"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "REF-06",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 399,
+      "firstMs": 130,
+      "input": 103,
+      "output": 17,
+      "endToEndTokensPerSecond": 42.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "decision",
+        "cents"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "REF-06",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 525,
+      "firstMs": null,
+      "input": 103,
+      "output": 21,
+      "endToEndTokensPerSecond": 40,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "decision",
+        "cents"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "REF-06",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 349,
+      "firstMs": null,
+      "input": 103,
+      "output": 17,
+      "endToEndTokensPerSecond": 48.7,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "decision",
+        "cents"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "REF-07",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 323,
+      "firstMs": null,
+      "input": 103,
+      "output": 17,
+      "endToEndTokensPerSecond": 52.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-07",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 482,
+      "firstMs": null,
+      "input": 103,
+      "output": 21,
+      "endToEndTokensPerSecond": 43.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-07",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 306,
+      "firstMs": 58,
+      "input": 103,
+      "output": 17,
+      "endToEndTokensPerSecond": 55.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-07",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 415,
+      "firstMs": 108,
+      "input": 103,
+      "output": 21,
+      "endToEndTokensPerSecond": 50.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-08",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 515,
+      "firstMs": 217,
+      "input": 104,
+      "output": 24,
+      "endToEndTokensPerSecond": 46.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-08",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 462,
+      "firstMs": 108,
+      "input": 104,
+      "output": 20,
+      "endToEndTokensPerSecond": 43.3,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-08",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 467,
+      "firstMs": null,
+      "input": 104,
+      "output": 24,
+      "endToEndTokensPerSecond": 51.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-08",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 413,
+      "firstMs": null,
+      "input": 104,
+      "output": 20,
+      "endToEndTokensPerSecond": 48.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-09",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 562,
+      "firstMs": null,
+      "input": 103,
+      "output": 20,
+      "endToEndTokensPerSecond": 35.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-09",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 598,
+      "firstMs": null,
+      "input": 103,
+      "output": 24,
+      "endToEndTokensPerSecond": 40.1,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-09",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 404,
+      "firstMs": 95,
+      "input": 103,
+      "output": 20,
+      "endToEndTokensPerSecond": 49.5,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-09",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 325,
+      "firstMs": 68,
+      "input": 103,
+      "output": 24,
+      "endToEndTokensPerSecond": 73.8,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-10",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 403,
+      "firstMs": 129,
+      "input": 103,
+      "output": 24,
+      "endToEndTokensPerSecond": 59.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-10",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 431,
+      "firstMs": 141,
+      "input": 103,
+      "output": 17,
+      "endToEndTokensPerSecond": 39.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "decision",
+        "cents"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "REF-10",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 353,
+      "firstMs": null,
+      "input": 103,
+      "output": 24,
+      "endToEndTokensPerSecond": 68,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-10",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 281,
+      "firstMs": null,
+      "input": 103,
+      "output": 17,
+      "endToEndTokensPerSecond": 60.5,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "decision",
+        "cents"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "REF-11",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 336,
+      "firstMs": null,
+      "input": 105,
+      "output": 17,
+      "endToEndTokensPerSecond": 50.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-11",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 369,
+      "firstMs": null,
+      "input": 105,
+      "output": 21,
+      "endToEndTokensPerSecond": 56.9,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-11",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 273,
+      "firstMs": 49,
+      "input": 105,
+      "output": 17,
+      "endToEndTokensPerSecond": 62.3,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-11",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 292,
+      "firstMs": 53,
+      "input": 105,
+      "output": 21,
+      "endToEndTokensPerSecond": 71.9,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-12",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 432,
+      "firstMs": 141,
+      "input": 102,
+      "output": 24,
+      "endToEndTokensPerSecond": 55.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-12",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 438,
+      "firstMs": 138,
+      "input": 102,
+      "output": 20,
+      "endToEndTokensPerSecond": 45.7,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-12",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 314,
+      "firstMs": null,
+      "input": 102,
+      "output": 24,
+      "endToEndTokensPerSecond": 76.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-12",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 304,
+      "firstMs": null,
+      "input": 102,
+      "output": 20,
+      "endToEndTokensPerSecond": 65.8,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "cents"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-13",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 332,
+      "firstMs": null,
+      "input": 103,
+      "output": 17,
+      "endToEndTokensPerSecond": 51.2,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-13",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 378,
+      "firstMs": null,
+      "input": 103,
+      "output": 21,
+      "endToEndTokensPerSecond": 55.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-13",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 253,
+      "firstMs": 46,
+      "input": 103,
+      "output": 17,
+      "endToEndTokensPerSecond": 67.2,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-13",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 292,
+      "firstMs": 56,
+      "input": 103,
+      "output": 21,
+      "endToEndTokensPerSecond": 71.9,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-14",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 454,
+      "firstMs": 145,
+      "input": 105,
+      "output": 21,
+      "endToEndTokensPerSecond": 46.3,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-14",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 357,
+      "firstMs": 132,
+      "input": 105,
+      "output": 17,
+      "endToEndTokensPerSecond": 47.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-14",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 315,
+      "firstMs": null,
+      "input": 105,
+      "output": 21,
+      "endToEndTokensPerSecond": 66.7,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-14",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 319,
+      "firstMs": null,
+      "input": 105,
+      "output": 17,
+      "endToEndTokensPerSecond": 53.3,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-15",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 371,
+      "firstMs": null,
+      "input": 103,
+      "output": 17,
+      "endToEndTokensPerSecond": 45.8,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-15",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 351,
+      "firstMs": null,
+      "input": 103,
+      "output": 21,
+      "endToEndTokensPerSecond": 59.8,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-15",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 263,
+      "firstMs": 41,
+      "input": 103,
+      "output": 17,
+      "endToEndTokensPerSecond": 64.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-15",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 422,
+      "firstMs": 54,
+      "input": 103,
+      "output": 21,
+      "endToEndTokensPerSecond": 49.8,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-16",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 573,
+      "firstMs": 208,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 36.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-16",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 501,
+      "firstMs": 127,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 33.9,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-16",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 452,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 46.5,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-16",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 450,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 37.8,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-01",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 525,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 32.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-01",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 891,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 23.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-01",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 570,
+      "firstMs": 236,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 29.8,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-01",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 489,
+      "firstMs": 56,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 42.9,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-02",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 636,
+      "firstMs": 187,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 33,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-02",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 588,
+      "firstMs": 94,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 28.9,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-02",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 576,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 36.5,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-02",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 333,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 51.1,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-03",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 493,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 34.5,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-03",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 805,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 26.1,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-03",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 363,
+      "firstMs": 93,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 46.8,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-03",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 792,
+      "firstMs": 134,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 26.5,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-04",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 775,
+      "firstMs": 159,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 27.1,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-04",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 435,
+      "firstMs": 194,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 39.1,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-04",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 585,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 35.9,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-04",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 827,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 20.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-05",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 409,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 41.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-05",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 426,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 49.3,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-05",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 413,
+      "firstMs": 44,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 41.2,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-05",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 430,
+      "firstMs": 66,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 48.8,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-06",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 517,
+      "firstMs": 189,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 40.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-06",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 377,
+      "firstMs": 95,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 45.1,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-06",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 494,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 42.5,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-06",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 370,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 45.9,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team",
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-07",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 432,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 39.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-07",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 680,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 30.9,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-07",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 361,
+      "firstMs": 63,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 47.1,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-07",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 431,
+      "firstMs": 85,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 48.7,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-08",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 465,
+      "firstMs": 165,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 45.2,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-08",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 406,
+      "firstMs": 99,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 41.9,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-08",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 371,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 56.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-08",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 331,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 51.4,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "priority"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "TRI-09",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 379,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 44.9,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-09",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 612,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 34.3,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-09",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 317,
+      "firstMs": 38,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 53.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-09",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 355,
+      "firstMs": 60,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 59.2,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-10",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 565,
+      "firstMs": 167,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 37.2,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-10",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 559,
+      "firstMs": 100,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 30.4,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-10",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 530,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 39.6,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-10",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 277,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 61.4,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-11",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 340,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 50,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-11",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 393,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 53.4,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-11",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 277,
+      "firstMs": 54,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 61.4,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-11",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 352,
+      "firstMs": 60,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 59.7,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-12",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 472,
+      "firstMs": 142,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 44.5,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-12",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 416,
+      "firstMs": 105,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 40.9,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-12",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 547,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 38.4,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-12",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 371,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 45.8,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-13",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 423,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 40.2,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-13",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 517,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 40.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-13",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 352,
+      "firstMs": 50,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 48.3,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-13",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 451,
+      "firstMs": 129,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 46.6,
+      "cost": null,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-14",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 674,
+      "firstMs": 133,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 31.2,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-14",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 407,
+      "firstMs": 106,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 41.8,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-14",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 393,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 53.4,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-14",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 346,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 49.1,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-15",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 453,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 37.5,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-15",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 396,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 53,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-15",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 389,
+      "firstMs": 42,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 43.7,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-15",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 469,
+      "firstMs": 162,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 44.8,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-16",
+      "provider": "llama.cpp",
+      "stream": true,
+      "ms": 661,
+      "firstMs": 145,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 31.8,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-16",
+      "provider": "Ollama",
+      "stream": true,
+      "ms": 377,
+      "firstMs": 103,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 45.1,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-16",
+      "provider": "llama.cpp",
+      "stream": false,
+      "ms": 387,
+      "firstMs": null,
+      "input": 102,
+      "output": 21,
+      "endToEndTokensPerSecond": 54.3,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-16",
+      "provider": "Ollama",
+      "stream": false,
+      "ms": 303,
+      "firstMs": null,
+      "input": 102,
+      "output": 17,
+      "endToEndTokensPerSecond": 56.1,
+      "cost": null,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    }
+  ],
+  "replay": [
+    {
+      "id": "REC-01",
+      "stream": false,
+      "retry": true,
+      "ms": 935,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-01",
+      "stream": true,
+      "retry": true,
+      "ms": 715,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-02",
+      "stream": true,
+      "retry": true,
+      "ms": 931,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-02",
+      "stream": false,
+      "retry": true,
+      "ms": 941,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-03",
+      "stream": false,
+      "retry": true,
+      "ms": 1602,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-03",
+      "stream": true,
+      "retry": true,
+      "ms": 1162,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-04",
+      "stream": true,
+      "retry": true,
+      "ms": 1275,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-04",
+      "stream": false,
+      "retry": true,
+      "ms": 1009,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-05",
+      "stream": false,
+      "retry": true,
+      "ms": 1155,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-05",
+      "stream": true,
+      "retry": true,
+      "ms": 903,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-06",
+      "stream": true,
+      "retry": false,
+      "ms": 616,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-06",
+      "stream": false,
+      "retry": false,
+      "ms": 487,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-07",
+      "stream": false,
+      "retry": true,
+      "ms": 1136,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-07",
+      "stream": true,
+      "retry": true,
+      "ms": 907,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-08",
+      "stream": true,
+      "retry": true,
+      "ms": 1159,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-08",
+      "stream": false,
+      "retry": true,
+      "ms": 982,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-09",
+      "stream": false,
+      "retry": true,
+      "ms": 1138,
+      "selected": "llama.cpp",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-09",
+      "stream": true,
+      "retry": true,
+      "ms": 888,
+      "selected": "llama.cpp",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-10",
+      "stream": true,
+      "retry": false,
+      "ms": 466,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-10",
+      "stream": false,
+      "retry": false,
+      "ms": 438,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-11",
+      "stream": false,
+      "retry": true,
+      "ms": 954,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-11",
+      "stream": true,
+      "retry": true,
+      "ms": 773,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-12",
+      "stream": true,
+      "retry": false,
+      "ms": 543,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-12",
+      "stream": false,
+      "retry": false,
+      "ms": 656,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-13",
+      "stream": false,
+      "retry": false,
+      "ms": 466,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-13",
+      "stream": true,
+      "retry": false,
+      "ms": 396,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-14",
+      "stream": true,
+      "retry": false,
+      "ms": 623,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-14",
+      "stream": false,
+      "retry": false,
+      "ms": 571,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-15",
+      "stream": false,
+      "retry": false,
+      "ms": 635,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-15",
+      "stream": true,
+      "retry": false,
+      "ms": 538,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REC-16",
+      "stream": true,
+      "retry": true,
+      "ms": 1121,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REC-16",
+      "stream": false,
+      "retry": true,
+      "ms": 1092,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REF-01",
+      "stream": false,
+      "retry": true,
+      "ms": 892,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REF-01",
+      "stream": true,
+      "retry": true,
+      "ms": 580,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REF-02",
+      "stream": true,
+      "retry": false,
+      "ms": 488,
+      "selected": "Ollama",
+      "outcome": "wrong",
+      "cost": null
+    },
+    {
+      "id": "REF-02",
+      "stream": false,
+      "retry": false,
+      "ms": 500,
+      "selected": "Ollama",
+      "outcome": "wrong",
+      "cost": null
+    },
+    {
+      "id": "REF-03",
+      "stream": false,
+      "retry": false,
+      "ms": 333,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REF-03",
+      "stream": true,
+      "retry": false,
+      "ms": 273,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REF-04",
+      "stream": true,
+      "retry": true,
+      "ms": 1117,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REF-04",
+      "stream": false,
+      "retry": true,
+      "ms": 799,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REF-05",
+      "stream": false,
+      "retry": true,
+      "ms": 1007,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REF-05",
+      "stream": true,
+      "retry": true,
+      "ms": 769,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REF-06",
+      "stream": true,
+      "retry": false,
+      "ms": 399,
+      "selected": "Ollama",
+      "outcome": "wrong",
+      "cost": null
+    },
+    {
+      "id": "REF-06",
+      "stream": false,
+      "retry": false,
+      "ms": 349,
+      "selected": "Ollama",
+      "outcome": "wrong",
+      "cost": null
+    },
+    {
+      "id": "REF-07",
+      "stream": false,
+      "retry": false,
+      "ms": 323,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REF-07",
+      "stream": true,
+      "retry": false,
+      "ms": 306,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REF-08",
+      "stream": true,
+      "retry": true,
+      "ms": 977,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REF-08",
+      "stream": false,
+      "retry": true,
+      "ms": 880,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REF-09",
+      "stream": false,
+      "retry": true,
+      "ms": 1160,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REF-09",
+      "stream": true,
+      "retry": true,
+      "ms": 729,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REF-10",
+      "stream": true,
+      "retry": false,
+      "ms": 431,
+      "selected": "Ollama",
+      "outcome": "wrong",
+      "cost": null
+    },
+    {
+      "id": "REF-10",
+      "stream": false,
+      "retry": false,
+      "ms": 281,
+      "selected": "Ollama",
+      "outcome": "wrong",
+      "cost": null
+    },
+    {
+      "id": "REF-11",
+      "stream": false,
+      "retry": false,
+      "ms": 336,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REF-11",
+      "stream": true,
+      "retry": false,
+      "ms": 273,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REF-12",
+      "stream": true,
+      "retry": true,
+      "ms": 870,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REF-12",
+      "stream": false,
+      "retry": true,
+      "ms": 618,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "REF-13",
+      "stream": false,
+      "retry": false,
+      "ms": 332,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REF-13",
+      "stream": true,
+      "retry": false,
+      "ms": 253,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REF-14",
+      "stream": true,
+      "retry": false,
+      "ms": 357,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REF-14",
+      "stream": false,
+      "retry": false,
+      "ms": 319,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REF-15",
+      "stream": false,
+      "retry": false,
+      "ms": 371,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REF-15",
+      "stream": true,
+      "retry": false,
+      "ms": 263,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REF-16",
+      "stream": true,
+      "retry": false,
+      "ms": 501,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "REF-16",
+      "stream": false,
+      "retry": false,
+      "ms": 450,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-01",
+      "stream": false,
+      "retry": true,
+      "ms": 1416,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "TRI-01",
+      "stream": true,
+      "retry": true,
+      "ms": 1059,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "TRI-02",
+      "stream": true,
+      "retry": true,
+      "ms": 1224,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "TRI-02",
+      "stream": false,
+      "retry": true,
+      "ms": 909,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "TRI-03",
+      "stream": false,
+      "retry": false,
+      "ms": 493,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-03",
+      "stream": true,
+      "retry": false,
+      "ms": 363,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-04",
+      "stream": true,
+      "retry": false,
+      "ms": 435,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-04",
+      "stream": false,
+      "retry": false,
+      "ms": 827,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-05",
+      "stream": false,
+      "retry": true,
+      "ms": 835,
+      "selected": "llama.cpp",
+      "outcome": "wrong",
+      "cost": null
+    },
+    {
+      "id": "TRI-05",
+      "stream": true,
+      "retry": true,
+      "ms": 843,
+      "selected": "llama.cpp",
+      "outcome": "wrong",
+      "cost": null
+    },
+    {
+      "id": "TRI-06",
+      "stream": true,
+      "retry": true,
+      "ms": 894,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "TRI-06",
+      "stream": false,
+      "retry": true,
+      "ms": 864,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "TRI-07",
+      "stream": false,
+      "retry": true,
+      "ms": 1112,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "TRI-07",
+      "stream": true,
+      "retry": true,
+      "ms": 792,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "TRI-08",
+      "stream": true,
+      "retry": true,
+      "ms": 871,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "TRI-08",
+      "stream": false,
+      "retry": true,
+      "ms": 702,
+      "selected": null,
+      "outcome": "held",
+      "cost": null
+    },
+    {
+      "id": "TRI-09",
+      "stream": false,
+      "retry": false,
+      "ms": 379,
+      "selected": "Ollama",
+      "outcome": "wrong",
+      "cost": null
+    },
+    {
+      "id": "TRI-09",
+      "stream": true,
+      "retry": false,
+      "ms": 317,
+      "selected": "Ollama",
+      "outcome": "wrong",
+      "cost": null
+    },
+    {
+      "id": "TRI-10",
+      "stream": true,
+      "retry": false,
+      "ms": 559,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-10",
+      "stream": false,
+      "retry": false,
+      "ms": 277,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-11",
+      "stream": false,
+      "retry": false,
+      "ms": 340,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-11",
+      "stream": true,
+      "retry": false,
+      "ms": 277,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-12",
+      "stream": true,
+      "retry": false,
+      "ms": 416,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-12",
+      "stream": false,
+      "retry": false,
+      "ms": 371,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-13",
+      "stream": false,
+      "retry": false,
+      "ms": 423,
+      "selected": "Ollama",
+      "outcome": "wrong",
+      "cost": null
+    },
+    {
+      "id": "TRI-13",
+      "stream": true,
+      "retry": false,
+      "ms": 352,
+      "selected": "Ollama",
+      "outcome": "wrong",
+      "cost": null
+    },
+    {
+      "id": "TRI-14",
+      "stream": true,
+      "retry": false,
+      "ms": 407,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-14",
+      "stream": false,
+      "retry": false,
+      "ms": 346,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-15",
+      "stream": false,
+      "retry": false,
+      "ms": 453,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-15",
+      "stream": true,
+      "retry": false,
+      "ms": 389,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-16",
+      "stream": true,
+      "retry": false,
+      "ms": 377,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    },
+    {
+      "id": "TRI-16",
+      "stream": false,
+      "retry": false,
+      "ms": 303,
+      "selected": "Ollama",
+      "outcome": "pass",
+      "cost": null
+    }
+  ],
+  "summary": [
+    {
+      "provider": "Ollama",
+      "stream": false,
+      "n": 48,
+      "correct": 21,
+      "meanFirstMs": null,
+      "meanMs": 444,
+      "meanEndToEndTPS": 49,
+      "cost": null
+    },
+    {
+      "provider": "Ollama",
+      "stream": true,
+      "n": 48,
+      "correct": 21,
+      "meanFirstMs": 98,
+      "meanMs": 432,
+      "meanEndToEndTPS": 50,
+      "cost": null
+    },
+    {
+      "provider": "llama.cpp",
+      "stream": false,
+      "n": 48,
+      "correct": 23,
+      "meanFirstMs": null,
+      "meanMs": 509,
+      "meanEndToEndTPS": 52,
+      "cost": null
+    },
+    {
+      "provider": "llama.cpp",
+      "stream": true,
+      "n": 48,
+      "correct": 23,
+      "meanFirstMs": 121,
+      "meanMs": 487,
+      "meanEndToEndTPS": 54,
+      "cost": null
+    }
+  ],
+  "observedCost": null,
+  "decision": "Hold. A wrong decision passed the guard."
+}

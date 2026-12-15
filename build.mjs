@@ -16,11 +16,17 @@ equal(catalogs.map(c => c.endpoints.map(e => [e.name, e.status, e.namedFunction,
   [["Tenstorrent", 0, true, true], ["SiliconFlow", 0, true, true]],
   [["Tenstorrent", 0, true, true], ["SiliconFlow", -2, true, false]],
 ]);
+const {summary, observedCost, rows} = example("readiness/hosted");
+equal(rows.length,24);
+equal(summary.map(s=>[s.provider,s.stream,s.correct,s.n]),[
+  ["Nebius",false,3,6],["Nebius",true,3,6],["SiliconFlow",false,4,6],["SiliconFlow",true,4,6],
+]);
 const script = await build({
   entryPoints: ["src/app.ts"],
   bundle: true,
   define: {
     __CATALOG__: JSON.stringify(catalogs),
+    __HOSTED__: JSON.stringify({summary, observedCost}),
     __HOLDOUT__: JSON.stringify(holdout.rows),
     __STUDY__: JSON.stringify(study()),
   },

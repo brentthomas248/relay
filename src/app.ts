@@ -1,4 +1,4 @@
-import { catalogView, review } from "./review.ts";
+import { catalogView, hostedView, review } from "./review.ts";
 import { headline, holdoutView, results } from "./holdout-view.ts";
 import { study, findings, evidence, lossTable, simView, signalsView } from "./experiment.ts";
 import { detect } from "./signals.ts";
@@ -534,6 +534,9 @@ document.addEventListener("click", (e) => {
       break;
     case "refund":
       show("Refund trace", holdoutView("original", "Refunds", "H-REF-01-original"));
+      break;
+    case "hosted":
+      show("OpenRouter · Hosted comparison", hostedView());
       break;
     case "catalog":
       show("Endpoint preflight", catalogView());

@@ -6,6 +6,8 @@
 
 The demo replays recorded responses in your browser. No account or API key is needed.
 
+[Provider readiness report](docs/readiness.md) · I pinned two Qwen3 30B routes through OpenRouter and measured 24 calls. A fallback fixed an invoice quantity. Both routes sent two payment tickets to the wrong team. [Inspect the recorded calls](examples/readiness/hosted.json).
+
 ## A two-minute review
 
 1. **Trace the refund** shows the failed check and the accepted underpayment. **Inspect all prompts** filters the five policies by workload and format.
@@ -22,7 +24,7 @@ node cli.mjs preflight examples/openrouter.json --snapshot examples/catalog/befo
 node cli.mjs preflight examples/openrouter.json --snapshot examples/catalog/after.json
 ```
 
-The local experiments recorded **884 responses** using the same Qwen2.5-Coder 7B weights through Ollama and llama.cpp. The public catalog observations concern a separate hosted model. No hosted inference ran.
+The original local experiments recorded **884 responses** using the same Qwen2.5-Coder 7B weights through Ollama and llama.cpp. The Qwen3 32B catalog hold and the Qwen3 30B hosted run are separate from those experiments.
 
 ## Frozen retry study
 

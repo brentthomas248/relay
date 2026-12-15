@@ -1,0 +1,559 @@
+{
+  "mode": "hosted",
+  "at": "2026-12-15T19:46:44.302Z",
+  "model": "qwen/qwen3-30b-a3b-instruct-2507",
+  "rows": [
+    {
+      "id": "REC-01",
+      "provider": "Nebius",
+      "stream": false,
+      "ms": 997,
+      "firstMs": null,
+      "input": 265,
+      "output": 24,
+      "endToEndTokensPerSecond": 24.1,
+      "cost": 0.0000337,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-01",
+      "provider": "SiliconFlow",
+      "stream": false,
+      "ms": 1507,
+      "firstMs": null,
+      "input": 265,
+      "output": 23,
+      "endToEndTokensPerSecond": 15.3,
+      "cost": 0.00003075,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-01",
+      "provider": "Nebius",
+      "stream": true,
+      "ms": 1303,
+      "firstMs": 796,
+      "input": 265,
+      "output": 24,
+      "endToEndTokensPerSecond": 18.4,
+      "cost": 0.0000337,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-01",
+      "provider": "SiliconFlow",
+      "stream": true,
+      "ms": 1853,
+      "firstMs": 613,
+      "input": 265,
+      "output": 23,
+      "endToEndTokensPerSecond": 12.4,
+      "cost": 0.00003075,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-01",
+      "provider": "SiliconFlow",
+      "stream": true,
+      "ms": 1353,
+      "firstMs": 596,
+      "input": 241,
+      "output": 19,
+      "endToEndTokensPerSecond": 14,
+      "cost": 0.00002739,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-01",
+      "provider": "Nebius",
+      "stream": true,
+      "ms": 863,
+      "firstMs": 501,
+      "input": 241,
+      "output": 16,
+      "endToEndTokensPerSecond": 18.5,
+      "cost": 0.0000289,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-01",
+      "provider": "SiliconFlow",
+      "stream": false,
+      "ms": 1210,
+      "firstMs": null,
+      "input": 241,
+      "output": 15,
+      "endToEndTokensPerSecond": 12.4,
+      "cost": 0.00002619,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-01",
+      "provider": "Nebius",
+      "stream": false,
+      "ms": 664,
+      "firstMs": null,
+      "input": 241,
+      "output": 16,
+      "endToEndTokensPerSecond": 24.1,
+      "cost": 0.0000289,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-01",
+      "provider": "Nebius",
+      "stream": false,
+      "ms": 852,
+      "firstMs": null,
+      "input": 247,
+      "output": 17,
+      "endToEndTokensPerSecond": 20,
+      "cost": 0.0000298,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-01",
+      "provider": "SiliconFlow",
+      "stream": false,
+      "ms": 1370,
+      "firstMs": null,
+      "input": 247,
+      "output": 12,
+      "endToEndTokensPerSecond": 8.8,
+      "cost": 0.00002583,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-01",
+      "provider": "Nebius",
+      "stream": true,
+      "ms": 816,
+      "firstMs": 465,
+      "input": 247,
+      "output": 17,
+      "endToEndTokensPerSecond": 20.8,
+      "cost": 0.0000298,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-01",
+      "provider": "SiliconFlow",
+      "stream": true,
+      "ms": 1032,
+      "firstMs": 604,
+      "input": 247,
+      "output": 12,
+      "endToEndTokensPerSecond": 11.6,
+      "cost": 0.00002583,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "REC-05",
+      "provider": "SiliconFlow",
+      "stream": true,
+      "ms": 1331,
+      "firstMs": 551,
+      "input": 262,
+      "output": 22,
+      "endToEndTokensPerSecond": 16.5,
+      "cost": 0.00003018,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-05",
+      "provider": "Nebius",
+      "stream": true,
+      "ms": 982,
+      "firstMs": 345,
+      "input": 262,
+      "output": 23,
+      "endToEndTokensPerSecond": 23.4,
+      "cost": 0.0000331,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REC-05",
+      "provider": "SiliconFlow",
+      "stream": false,
+      "ms": 1385,
+      "firstMs": null,
+      "input": 262,
+      "output": 22,
+      "endToEndTokensPerSecond": 15.9,
+      "cost": 0.00003018,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REC-05",
+      "provider": "Nebius",
+      "stream": false,
+      "ms": 756,
+      "firstMs": null,
+      "input": 262,
+      "output": 23,
+      "endToEndTokensPerSecond": 30.4,
+      "cost": 0.0000331,
+      "status": "wrong",
+      "mismatchedFields": [
+        "quantity"
+      ],
+      "blocked": true
+    },
+    {
+      "id": "REF-05",
+      "provider": "Nebius",
+      "stream": false,
+      "ms": 600,
+      "firstMs": null,
+      "input": 243,
+      "output": 16,
+      "endToEndTokensPerSecond": 26.7,
+      "cost": 0.0000291,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-05",
+      "provider": "SiliconFlow",
+      "stream": false,
+      "ms": 1101,
+      "firstMs": null,
+      "input": 243,
+      "output": 15,
+      "endToEndTokensPerSecond": 13.6,
+      "cost": 0.00002637,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-05",
+      "provider": "Nebius",
+      "stream": true,
+      "ms": 1001,
+      "firstMs": 558,
+      "input": 243,
+      "output": 20,
+      "endToEndTokensPerSecond": 20,
+      "cost": 0.0000303,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "REF-05",
+      "provider": "SiliconFlow",
+      "stream": true,
+      "ms": 1186,
+      "firstMs": 618,
+      "input": 243,
+      "output": 15,
+      "endToEndTokensPerSecond": 12.6,
+      "cost": 0.00002637,
+      "status": "pass",
+      "mismatchedFields": [],
+      "blocked": false
+    },
+    {
+      "id": "TRI-05",
+      "provider": "SiliconFlow",
+      "stream": true,
+      "ms": 852,
+      "firstMs": 504,
+      "input": 247,
+      "output": 12,
+      "endToEndTokensPerSecond": 14.1,
+      "cost": 0.00002583,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-05",
+      "provider": "Nebius",
+      "stream": true,
+      "ms": 736,
+      "firstMs": 444,
+      "input": 247,
+      "output": 13,
+      "endToEndTokensPerSecond": 17.7,
+      "cost": 0.0000286,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-05",
+      "provider": "SiliconFlow",
+      "stream": false,
+      "ms": 1074,
+      "firstMs": null,
+      "input": 247,
+      "output": 12,
+      "endToEndTokensPerSecond": 11.2,
+      "cost": 0.00002583,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    },
+    {
+      "id": "TRI-05",
+      "provider": "Nebius",
+      "stream": false,
+      "ms": 468,
+      "firstMs": null,
+      "input": 247,
+      "output": 13,
+      "endToEndTokensPerSecond": 27.8,
+      "cost": 0.0000286,
+      "status": "wrong",
+      "mismatchedFields": [
+        "team"
+      ],
+      "blocked": false
+    }
+  ],
+  "replay": [
+    {
+      "id": "REC-01",
+      "stream": false,
+      "retry": false,
+      "ms": 997,
+      "selected": "Nebius",
+      "outcome": "pass",
+      "cost": 0.0000337
+    },
+    {
+      "id": "REC-01",
+      "stream": true,
+      "retry": false,
+      "ms": 1303,
+      "selected": "Nebius",
+      "outcome": "pass",
+      "cost": 0.0000337
+    },
+    {
+      "id": "REF-01",
+      "stream": true,
+      "retry": false,
+      "ms": 863,
+      "selected": "Nebius",
+      "outcome": "pass",
+      "cost": 0.0000289
+    },
+    {
+      "id": "REF-01",
+      "stream": false,
+      "retry": false,
+      "ms": 664,
+      "selected": "Nebius",
+      "outcome": "pass",
+      "cost": 0.0000289
+    },
+    {
+      "id": "TRI-01",
+      "stream": false,
+      "retry": false,
+      "ms": 852,
+      "selected": "Nebius",
+      "outcome": "wrong",
+      "cost": 0.0000298
+    },
+    {
+      "id": "TRI-01",
+      "stream": true,
+      "retry": false,
+      "ms": 816,
+      "selected": "Nebius",
+      "outcome": "wrong",
+      "cost": 0.0000298
+    },
+    {
+      "id": "REC-05",
+      "stream": true,
+      "retry": true,
+      "ms": 2313,
+      "selected": "SiliconFlow",
+      "outcome": "pass",
+      "cost": 0.00006328
+    },
+    {
+      "id": "REC-05",
+      "stream": false,
+      "retry": true,
+      "ms": 2141,
+      "selected": "SiliconFlow",
+      "outcome": "pass",
+      "cost": 0.00006328
+    },
+    {
+      "id": "REF-05",
+      "stream": false,
+      "retry": false,
+      "ms": 600,
+      "selected": "Nebius",
+      "outcome": "pass",
+      "cost": 0.0000291
+    },
+    {
+      "id": "REF-05",
+      "stream": true,
+      "retry": false,
+      "ms": 1001,
+      "selected": "Nebius",
+      "outcome": "pass",
+      "cost": 0.0000303
+    },
+    {
+      "id": "TRI-05",
+      "stream": true,
+      "retry": false,
+      "ms": 736,
+      "selected": "Nebius",
+      "outcome": "wrong",
+      "cost": 0.0000286
+    },
+    {
+      "id": "TRI-05",
+      "stream": false,
+      "retry": false,
+      "ms": 468,
+      "selected": "Nebius",
+      "outcome": "wrong",
+      "cost": 0.0000286
+    }
+  ],
+  "catalog": {
+    "source": "https://openrouter.ai/api/v1/models/qwen/qwen3-30b-a3b-instruct-2507/endpoints",
+    "at": "2026-12-15T19:46:44.600Z",
+    "ok": true,
+    "endpoints": [
+      {
+        "slug": "nebius/fp8",
+        "name": "Nebius",
+        "status": 0,
+        "namedFunction": true,
+        "inputUSDPerMillion": 0.1,
+        "outputUSDPerMillion": 0.3,
+        "quantization": "fp8",
+        "ok": true,
+        "blockers": []
+      },
+      {
+        "slug": "siliconflow/fp8",
+        "name": "SiliconFlow",
+        "status": 0,
+        "namedFunction": true,
+        "inputUSDPerMillion": 0.09,
+        "outputUSDPerMillion": 0.3,
+        "quantization": "fp8",
+        "ok": true,
+        "blockers": []
+      }
+    ],
+    "modelListing": {
+      "model": "qwen/qwen3-30b-a3b-instruct-2507",
+      "checks": {
+        "pricing": true,
+        "context": true,
+        "outputLimit": true,
+        "features": true,
+        "datacenters": false
+      },
+      "missing": [
+        "datacenters"
+      ]
+    }
+  },
+  "summary": [
+    {
+      "provider": "Nebius",
+      "stream": false,
+      "n": 6,
+      "correct": 3,
+      "meanFirstMs": null,
+      "meanMs": 723,
+      "meanEndToEndTPS": 26,
+      "cost": 0.00018319999999999998
+    },
+    {
+      "provider": "Nebius",
+      "stream": true,
+      "n": 6,
+      "correct": 3,
+      "meanFirstMs": 518,
+      "meanMs": 950,
+      "meanEndToEndTPS": 20,
+      "cost": 0.00018439999999999998
+    },
+    {
+      "provider": "SiliconFlow",
+      "stream": false,
+      "n": 6,
+      "correct": 4,
+      "meanFirstMs": null,
+      "meanMs": 1275,
+      "meanEndToEndTPS": 13,
+      "cost": 0.00016515
+    },
+    {
+      "provider": "SiliconFlow",
+      "stream": true,
+      "n": 6,
+      "correct": 4,
+      "meanFirstMs": 581,
+      "meanMs": 1268,
+      "meanEndToEndTPS": 14,
+      "cost": 0.00016634999999999998
+    }
+  ],
+  "observedCost": 0.0006991,
+  "decision": "Hold. A wrong decision passed the guard."
+}

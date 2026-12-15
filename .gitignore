@@ -1,3 +1,6 @@
 dist/
 artifacts/
 node_modules/
+
+.env
+.env.*

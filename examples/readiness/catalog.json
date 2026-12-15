@@ -1,0 +1,52 @@
+{
+  "mode": "catalog",
+  "at": "2026-12-15T19:39:38.041Z",
+  "model": "qwen/qwen3-32b",
+  "rows": [],
+  "replay": [],
+  "catalog": {
+    "source": "https://openrouter.ai/api/v1/models/qwen/qwen3-32b/endpoints",
+    "at": "2026-12-15T19:39:38.289Z",
+    "ok": false,
+    "endpoints": [
+      {
+        "slug": "tenstorrent/fp8",
+        "name": "Tenstorrent",
+        "status": 0,
+        "namedFunction": true,
+        "inputUSDPerMillion": 0.14,
+        "outputUSDPerMillion": 0.4,
+        "quantization": "fp8",
+        "ok": true,
+        "blockers": []
+      },
+      {
+        "slug": "siliconflow/fp8",
+        "name": "SiliconFlow",
+        "status": -2,
+        "namedFunction": true,
+        "inputUSDPerMillion": 0.14,
+        "outputUSDPerMillion": 0.57,
+        "quantization": "fp8",
+        "ok": false,
+        "blockers": [
+          "Catalog status -2 (expected 0)"
+        ]
+      }
+    ],
+    "modelListing": {
+      "model": "qwen/qwen3-32b",
+      "checks": {
+        "pricing": true,
+        "context": true,
+        "outputLimit": true,
+        "features": true,
+        "datacenters": false
+      },
+      "missing": [
+        "datacenters"
+      ]
+    }
+  },
+  "decision": "Hold before inference. Inspect status, capabilities and prices."
+}

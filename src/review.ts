@@ -4,6 +4,10 @@ import type { preflight } from "./preflight.ts";
 
 type Report = ReturnType<typeof preflight>;
 declare const __CATALOG__: [Report, Report];
+declare const __HOSTED__: {
+  summary: {provider:string; stream:boolean; correct:number; n:number; meanFirstMs:number|null; meanMs:number}[];
+  observedCost:number;
+};
 const [before, after] = __CATALOG__;
 const labels = {
   first: "First answer", guard: "Guard only", same: "Same prompt",
@@ -60,11 +64,12 @@ export function review() {
         <button class="inline" data-do="refund">Trace the refund →</button>
       </div>
       <div class="reviewSection onboard">
-        <div class="eyebrow">03 &nbsp; OpenRouter &nbsp; / &nbsp; Public catalog only</div>
-        <h2>Pause the hosted test</h2>
-        <p>The ${endpoint.name} FP8 route for Qwen3 32B went from status ${previous.status} to ${endpoint.status}. Both snapshots listed named function support. I separated the checks so a status change no longer looks like a missing capability.</p>
-        <p><strong>Next check</strong> &nbsp; Require status 0, confirm price and quota, then test one approved tool call. No hosted inference ran.</p>
-        <button class="inline" data-do="catalog">Compare catalog snapshots →</button>
+        <div class="eyebrow">03 &nbsp; OpenRouter &nbsp; / &nbsp; 24 hosted calls</div>
+        <h2>A fallback fixed the invoice</h2>
+        <p>I held the 32B test when the ${endpoint.name} route changed from status ${previous.status} to ${endpoint.status}. For Qwen3 30B, two FP8 routes passed preflight.</p>
+        <p>Switching from Nebius to SiliconFlow corrected a billed quantity. Both routes misdirected the same two payment tickets.</p>
+        <button class="inline" data-do="hosted">Compare hosted calls →</button>
+        <button class="inline" data-do="catalog">Inspect the 32B hold →</button>
       </div>
       <div class="reviewNote">
         <strong>Local evidence</strong> &nbsp; 360 calls on the same Qwen2.5-Coder 7B weights via Ollama and llama.cpp.
@@ -86,4 +91,18 @@ export function catalogView() {
     <h3>Provider follow-up</h3><p>Can you confirm availability for the siliconflow/fp8 route on qwen/qwen3-32b and whether any routing restrictions apply? The catalog still lists named function selection. We paused before inference.</p>
     <p>Recorded prices per million tokens, input / output</p>
     <pre>${after.endpoints.map(e => e.name + "  $" + e.inputUSDPerMillion + " / $" + e.outputUSDPerMillion).join("\n")}</pre>`;
+}
+
+export function hostedView() {
+  const {summary, observedCost} = __HOSTED__;
+  return `<p>Qwen3 30B A3B Instruct 2507 · FP8 · December 15, 2026. Six fictional tasks, two routes and two response modes. Each call pinned one route with gateway fallback disabled.</p>
+    <div class="scroll"><table class="loss"><thead><tr><th>Route</th><th>Mode</th><th>Correct</th><th>First output</th><th>Total</th></tr></thead>
+    <tbody>${summary.map(s => `<tr><td>${s.provider}</td><td>${s.stream ? "Stream":"Standard"}</td><td>${s.correct}/${s.n}</td><td>${s.meanFirstMs === null ? "—" : s.meanFirstMs+" ms"}</td><td>${s.meanMs} ms</td></tr>`).join("")}</tbody></table></div>
+    <p>Mean client times. First output excludes heartbeats and empty markers. The 24 calls reported $${observedCost.toFixed(7)} in total. Setup calls excluded. This sample is too small to rank providers.</p>
+    <h3>REC-05 · A useful retry</h3>
+    <p>The order listed three units and the invoice billed two. The guard caught a quantity mismatch on Nebius. Replaying SiliconFlow as backup returned the correct decision in both modes.</p>
+    <h3>TRI-01 and TRI-05 · A missed rule</h3>
+    <p>Both routes got the team wrong on two payment issues without outages. The guard accepted the first answer, so the retry never ran. I would require billing for these tickets before testing again.</p>
+    <h3>One streaming edge case</h3>
+    <p>A usage trailer repeated the terminal choice. Relay accepts the repeated marker only with accounting and no new output. The regression test rejects late content.</p>`;
 }
