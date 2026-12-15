@@ -1,0 +1,149 @@
+body.reviewing > header, body.reviewing > main, body:not(.reviewing) #review {
+  display: none;
+}
+#review {
+  width: min(1050px, 93%);
+  margin: auto;
+  color: #16283d;
+  outline: none;
+  padding-bottom: 32px;
+}
+.reviewTop {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  min-height: 80px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.reviewTop span { color: #94a2b2; margin: 0 5px }
+.reviewTop button { margin-left: auto }
+.reviewBrand {
+  font-weight: 780;
+  font-size: 27px;
+  color: var(--ink);
+  letter-spacing: -1.3px;
+}
+.reviewBrand::before {
+  content: "";
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 5px solid var(--action);
+  border-radius: 50% 50% 0;
+  transform: rotate(-45deg);
+  vertical-align: -3px;
+  margin-right: 11px;
+}
+.verdict {
+  background: #13243d;
+  border-radius: 16px 16px 0 0;
+  padding: 31px 40px;
+  color: white;
+}
+.eyebrow {
+  font-weight: 720;
+  font-size: 12px;
+  letter-spacing: 1.35px;
+  color: #4754aa;
+  text-transform: uppercase;
+}
+.verdict .eyebrow { color: #78ddce }
+.verdict h1 { font-size: clamp(29px,4vw,45px); letter-spacing:-1.6px; margin:10px 0 }
+.verdict p { max-width: 810px; font-size: 18px; line-height: 1.5; color: #d8e5f5 }
+.verdict strong { color: #fff }
+.reviewBody {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+  border: 1px solid var(--line);
+  border-top: 0;
+  border-radius: 0 0 16px 16px;
+}
+.reviewSection {
+  padding: 29px 40px;
+  border-bottom: 1px solid var(--line);
+  min-width: 0;
+}
+.reviewSection:first-child, .reviewNote { grid-column: 1/-1 }
+.reviewSection h2 { margin: 5px 0 7px; font-size: 23px; line-height: 1.25 }
+.reviewSection p { color: #3d5068; line-height: 1.55 }
+.reviewSection p + p { margin-top: 12px }
+.reviewSection .inline { margin-top: 13px; font-weight: 650 }
+.comparisonRow {
+  display: grid;
+  grid-template-columns: 130px minmax(0,1fr) repeat(3,70px);
+  gap: 8px;
+  align-items: center;
+  text-align: right;
+  margin: 8px 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+.comparisonRow b { text-align: left; font-weight: 550 }
+.comparisonRow.legend { margin-top: 16px; font-size: 13px; color: var(--muted) }
+.comparisonRow span:nth-child(3) { color: #006e60 }
+.comparisonRow span:nth-child(4) { color: #a03228 }
+.mix { background: #dce3ef; height: 19px; display: flex; overflow: hidden; border-radius: 3px }
+.mix span:first-child { background: #098075 }
+.mix span:nth-child(2) { background: #c44e3c }
+.reading { margin-top: 17px }
+.incident { border-right: 1px solid var(--line) }
+.refundPath {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 6px;
+  text-align: center;
+  font-size: 12px;
+  color: #485c72;
+  margin: 14px 0;
+}
+.refundPath div { background: #f2f5fa; border-radius: 6px; padding: 9px 2px }
+.refundPath b { display: block; color: var(--ink); font-size: 21px }
+.refundPath div:nth-child(2) { background: #fff1ee; color: #9d3327 }
+.refundPath div:nth-child(2) b, .refundPath div:last-child b { color: inherit }
+.refundPath div:last-child { background: #e5f5f2; color: #01695a }
+.reviewNote { padding: 20px 40px; font-size: 13px; color: #53647a }
+.reviewNote span { display: block; margin-top: 5px }
+.reviewNote code { font-family: var(--mono); color: #253d64 }
+@media screen and (max-width: 880px) {
+  .reviewBody { grid-template-columns: 1fr }
+  .incident { border-right: 0 }
+  .reviewSection, .verdict, .reviewNote { padding: 22px }
+  .comparisonRow { grid-template-columns: 110px minmax(0,1fr) repeat(3,54px) }
+}
+@media screen and (max-width: 560px) {
+  .reviewTop { flex-wrap: wrap; gap: 6px; padding: 12px 0 }
+  .reviewTop div:nth-child(2) { order: 3; width:100%; font-size:13px }
+  .verdict p { font-size: 16px }
+  .reviewSection, .verdict, .reviewNote { padding: 19px 15px }
+  .reviewSection h2 { font-size: 21px }
+  .comparisonRow { grid-template-columns: 1fr 48px 44px 35px; gap: 3px; font-size: 13px; margin: 11px 0 }
+  .comparisonRow.legend { font-size: 12px }
+  .comparisonRow.legend div { display: none }
+  .mix { grid-column: 1/-1; grid-row: 2; height: 10px }
+  .refundPath { font-size: 11px }
+  .refundPath b { font-size: 17px }
+  nav { justify-content: space-between; gap: 4px }
+  nav button { font-size: 12px }
+}
+@page { size: Letter; margin: 0.42in 0.46in }
+@media print {
+  body.reviewing, :root { background: white; print-color-adjust: exact }
+  #review { width: 100%; padding: 0; font-size: 14px }
+  #review button { display: none }
+  .reviewTop { min-height: 0; margin-bottom: 7px; justify-content: space-between }
+  .verdict { padding: 16px 22px }
+  .verdict h1 { font-size: 34px; margin: 7px 0 }
+  .verdict p { font-size: 15px }
+  .reviewSection { padding: 13px 21px }
+  .reviewSection h2 { font-size: 20px }
+  .reviewSection p { line-height: 1.4 }
+  .eyebrow { font-size: 11px; letter-spacing: 1px }
+  .comparisonRow { font-size:14px; margin: 6px 0 }
+  .mix { height: 16px }
+  .reading { margin-top: 12px }
+  .refundPath { margin: 10px 0; font-size: 11px }
+  .refundPath b { font-size: 18px }
+  .reviewNote { padding: 10px 21px; font-size: 12px }
+}

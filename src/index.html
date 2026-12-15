@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none';"
+    />
+    <title>Relay | Provider evaluation by Brent Showalter</title>
+    <style>
+      /*STYLE*/
+    </style>
+  </head>
+  <body class="reviewing">
+    <article id="review" tabindex="-1"></article>
+    <header>
+      <div class="wrap top">
+        <div class="brand">
+          <svg width="34" height="32" viewBox="0 0 36 32" fill="none" aria-hidden="true">
+            <path
+              d="M2 8h8c7 0 8 16 16 16h7M2 24h8c7 0 8-16 16-16h7"
+              stroke="currentColor"
+              stroke-width="4.6"
+            />
+            <circle cx="6" cy="8" r="4.5" fill="currentColor" />
+            <circle cx="30" cy="8" r="4.5" fill="currentColor" />
+            <circle cx="30" cy="24" r="4.5" fill="currentColor" />
+            <circle cx="6" cy="24" r="4.5" fill="currentColor" /></svg
+          >Relay
+        </div>
+        <nav>
+          <button data-do="overview">Launch review</button
+          ><button data-do="jump">Fallback</button><button data-do="changes">Regressions</button
+          ><button data-do="methods">Method</button>
+        </nav>
+        <div class="tools">
+          <button class="plain" data-do="import" title="Load a local paired capture">
+            <i data-icon="up"></i>Import</button
+          ><button class="border" data-do="export"><i data-icon="down"></i>Export</button>
+        </div>
+        <input id="file" type="file" accept=".json,application/json" hidden />
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="hero">
+        <div>
+          <div class="title">
+            <h1>Provider evaluation</h1>
+            <span id="origin"></span>
+          </div>
+          <div class="sub" id="summary"></div>
+        </div>
+        <div class="actions">
+          <select id="source" aria-label="Evidence source">
+            <option value="local">Local benchmark</option>
+            <option value="demo">Synthetic demo</option>
+            <option value="imported" hidden>Imported file</option>
+          </select>
+          <select aria-label="Workload" id="group">
+            <option value="all">All workloads</option></select
+          ><button class="primary" data-do="replay"><i data-icon="play"></i>Run replay</button>
+        </div>
+      </div>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <section id="holdout" class="route"></section>
+      <section id="study" class="route"></section>
+      <section class="explorer">
+        <div class="matrix">
+          <div class="sectionhead">
+            <h2>Case outcomes</h2>
+            <div class="segments" id="switch"></div>
+          </div>
+          <div id="grid"></div>
+          <div id="legend"></div>
+          <div id="story"></div>
+        </div>
+        <aside id="detail" aria-label="Trace inspector"></aside>
+      </section>
+      <section class="route">
+        <div class="sectionhead">
+          <h2>Single-provider policy</h2>
+          <button class="inline" data-do="reset">Reset policy</button>
+        </div>
+        <div class="controls">
+          <label
+            >Optimize for<select id="goal">
+              <option value="cost">Lowest cost</option>
+              <option value="latency">Fastest p95</option>
+            </select></label
+          >
+          <label
+            >Quality check<select id="gate">
+              <option value="pass">Task success</option>
+              <option value="schema">Schema only</option>
+            </select></label
+          >
+          <label
+            ><span>Minimum quality <output id="q"></output></span
+            ><input type="range" id="floor" min="50" max="100" step="1" value="90"
+          /></label>
+          <label
+            ><span>p95 limit <output id="l"></output></span
+            ><input type="range" id="limit" min="200" max="3000" step="50" value="1200"
+          /></label>
+        </div>
+        <div id="decision" aria-live="polite"></div>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Endpoint</th>
+                <th>Schema</th>
+                <th>Task success</th>
+                <th>Availability</th>
+                <th>p95 time</th>
+                <th>Tokens/s</th>
+                <th>$/1k correct</th>
+                <th>Decision</th>
+              </tr>
+            </thead>
+            <tbody id="ranking"></tbody>
+          </table>
+        </div>
+        <div class="footnote">
+          Select an endpoint to inspect its traces. Cost includes unsuccessful attempts.
+          <button class="inline" data-do="methods">Metric definitions</button>
+        </div>
+      </section>
+      <section class="route">
+        <h2>Would the baseline routes still work?</h2>
+        <div class="footnote">
+          Keep each workload’s original choice and compare correct answers across runs. Select a
+          workload to inspect it.
+        </div>
+        <div id="backtest"></div>
+        <div class="footnote">
+          Uses your current policy across all workloads. New choices use candidate results and need
+          a fresh run for validation.
+        </div>
+      </section>
+      <section class="route" id="fallback">
+        <div class="sectionhead">
+          <h2>Fallback simulator</h2>
+          <span class="tag">Replay estimate</span>
+        </div>
+        <div class="controls">
+          <label>First choice<select id="primary"></select></label>
+          <label>Second choice<select id="backup"></select></label>
+          <label
+            >Retry trigger<select id="guard">
+              <option value="rules">Schema + business rules</option>
+              <option value="schema">Schema only</option>
+            </select></label
+          >
+          <label
+            ><span>Total deadline <output id="deadlineLabel"></output></span
+            ><input id="deadline" type="range" min="100" max="6000" value="3000" step="100"
+          /></label>
+        </div>
+        <div id="sim" aria-live="polite"></div>
+      </section>
+      <section class="route" id="signals"></section>
+      <section class="route" id="paired"></section>
+      <footer>
+        <span>Relay &nbsp;·&nbsp; An independent evaluation project by Brent Showalter</span
+        ><span>Local processing only &nbsp; / &nbsp; v2.1</span>
+      </footer>
+    </main>
+    <dialog id="modal" aria-labelledby="dialogtitle">
+      <div class="sectionhead">
+        <h2 id="dialogtitle"></h2>
+        <button data-do="close" aria-label="Close dialog" class="plain">✕</button>
+      </div>
+      <div id="modalbody"></div>
+    </dialog>
+    <script>
+      /*SCRIPT*/
+    </script>
+  </body>
+</html>

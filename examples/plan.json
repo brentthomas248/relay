@@ -1,0 +1,7 @@
+{
+  "model": "example/placeholder",
+  "endpoints": [
+    { "slug": "provider-a", "name": "Provider A" },
+    { "slug": "provider-b", "name": "Provider B" }
+  ]
+}

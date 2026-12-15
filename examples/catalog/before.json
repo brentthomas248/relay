@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-15T17:56:56+00:00",
+  "source": "https://openrouter.ai/api/v1/models/qwen/qwen3-32b/endpoints",
+  "data": {
+    "id": "qwen/qwen3-32b",
+    "endpoints": [
+      {
+        "tag": "tenstorrent/fp8",
+        "provider_name": "Tenstorrent",
+        "status": 0,
+        "quantization": "fp8",
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "temperature",
+          "repetition_penalty",
+          "top_p",
+          "stop",
+          "top_k",
+          "seed",
+          "min_p",
+          "max_tokens",
+          "top_a",
+          "frequency_penalty",
+          "logit_bias",
+          "presence_penalty",
+          "logprobs",
+          "top_logprobs",
+          "tools",
+          "tool_choice"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": true,
+          "function": true
+        },
+        "pricing": {
+          "prompt": "0.00000014",
+          "completion": "0.0000004",
+          "input_cache_read": "0.00000009",
+          "discount": 0
+        }
+      },
+      {
+        "tag": "siliconflow/fp8",
+        "provider_name": "SiliconFlow",
+        "status": 0,
+        "quantization": "fp8",
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "structured_outputs",
+          "response_format",
+          "temperature",
+          "top_p",
+          "top_k",
+          "frequency_penalty",
+          "tools",
+          "tool_choice",
+          "max_tokens",
+          "strict_tool_schemas"
+        ],
+        "supports_tool_choice": {
+          "none": true,
+          "auto": true,
+          "required": false,
+          "function": true
+        },
+        "pricing": {
+          "prompt": "0.00000014",
+          "completion": "0.00000057",
+          "discount": 0
+        }
+      }
+    ]
+  }
+}

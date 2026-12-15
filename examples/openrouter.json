@@ -1,0 +1,7 @@
+{
+  "model":"qwen/qwen3-32b",
+  "endpoints":[
+    {"slug":"tenstorrent/fp8","name":"Tenstorrent"},
+    {"slug":"siliconflow/fp8","name":"SiliconFlow"}
+  ]
+}

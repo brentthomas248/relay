@@ -1,0 +1,35 @@
+{
+  "version": "relay.holdout.1",
+  "seed": "relay-holdout-1",
+  "deadline": 3000,
+  "config": {
+    "model": "qwen2.5-coder:7b",
+    "endpoints": [
+      {
+        "slug": "ollama",
+        "name": "Ollama",
+        "port": 11434
+      },
+      {
+        "slug": "llama.cpp",
+        "name": "llama.cpp",
+        "port": 18542
+      }
+    ],
+    "transport": "loopback"
+  },
+  "maxRequests": 432,
+  "fixtures": "c2303acee9368cbb7d94e3ecb9448d18b0febccc18ba1295096e3557b7ab2a78",
+  "requests": "5a059721cfdee618a6624ae041199b030589f9bfece0ee6dae7f6d15197fcbd6",
+  "sources": {
+    "src/fallback.ts": "542f6e6c89a1664322c87548a6ff742c9b822b268297d659a5defddb6790b597",
+    "src/deterministic.ts": "a2c9be7b4501f7ee5ea02d29bd530a969635ab68f5a9314a0ee5ecf31a070bfc",
+    "src/collector.ts": "a3b88ec7dc68b2068c1c5ebc228bbae8e730d62377f7a06aff0d16c00c0caedf",
+    "src/engine.ts": "fc214ae2ca39f201fda05c3fffc648ff230e00d5360ca36970f1282913b86d89",
+    "src/cases.ts": "1085f58987bb489d3bd79055ee2b3a0bed9279017dd917aab2f75e202f1b43fb",
+    "src/holdout.ts": "818874dc7ee5787b70baa76aec9d5d19ac488e381746565716a0551b05eece4d",
+    "trial.mjs": "a004b2b911dbb44a84e9b9f43f448a9223b0dd1ec0eb248ffd60fb54d5ebc9d8",
+    "proof.mjs": "422a893257e85ceb9d522f769090802f3c52f68445f9f96596571cf8eaf7249f",
+    "docs/holdout-plan.md": "61e30752c43431c5a02ffbb40eaf5ce29213a317bd58e876a91148d604ed25fd"
+  }
+}
